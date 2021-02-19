@@ -1,3 +1,13 @@
+> 我的 CSDN 博客:https://blog.csdn.net/gdutxiaoxu <br>
+> 我的掘金：https://juejin.im/user/2207475076966584  <br>
+> github: https://github.com/gdutxiaoxu/  <br>
+> **微信公众号：程序员徐公(stormjun94)**  <br>
+> 知乎：https://www.zhihu.com/people/xujun94  <br>
+
+
+**如果觉得对你有所帮助的，可以关注我的微信公众号，程序员徐公。主要跟新 Android 技术，算法，职场相关的。**
+
+![](https://gitee.com/gdutxiaoxu/blog-picture/raw/master/21/01/qrcode_for_gh_f0b7a2d93f70_430%20(2).jpg)
 
 
 ## 说明
