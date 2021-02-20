@@ -5,7 +5,7 @@
 > 知乎：https://www.zhihu.com/people/xujun94  <br>
 
 
-**如果觉得对你有所帮助的，可以关注我的微信公众号，程序员徐公。主要跟新 Android 技术，算法，职场相关的。**
+**如果觉得对你有所帮助的，可以关注我的微信公众号，程序员徐公。主要更新 Android 技术，算法，职场相关的。**
 
 ![](https://gitee.com/gdutxiaoxu/blog-picture/raw/master/21/01/qrcode_for_gh_f0b7a2d93f70_430%20(2).jpg)
 
