@@ -98,6 +98,7 @@ AnchorTaskDispatcher.instance.setContext(this).setLogLevel(LogUtils.LogLevel.DEB
 2. `setTimeOutMillion` 方法是配合 await() 方法使用的，单独调用没有任何效果，表示 await 等待的超时时间
 3. `await` 阻塞当前线程，等待所有任务执行完毕之后，会自动往下走
 4. `await()` 方法必须在 start 方法之后调用
+5. `setThreadPoolExecutor` 设置 task 执行的线程池
 
 
 ## AnchorTask 介绍
