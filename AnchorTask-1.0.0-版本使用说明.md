@@ -1,3 +1,15 @@
+> 我的 CSDN 博客:https://blog.csdn.net/gdutxiaoxu <br>
+> 我的掘金：https://juejin.im/user/2207475076966584  <br>
+> github: https://github.com/gdutxiaoxu/  <br>
+> **微信公众号：程序员徐公(stormjun94)**  <br>
+> 知乎：https://www.zhihu.com/people/xujun94  <br>
+
+
+**如果觉得对你有所帮助的，可以关注我的微信公众号，程序员徐公。主要跟新 Android 技术，算法，职场相关的。**
+
+![](https://gitee.com/gdutxiaoxu/blog-picture/raw/master/21/01/qrcode_for_gh_f0b7a2d93f70_430%20(2).jpg)
+
+
 ## 更新说明
 
 1. 之前的 0.1.0 版本 配置前置依赖任务，是通过 `AnchorTask getDependsTaskList` 的方式，这种方式不太直观，1.0.0 放弃了这种方式，参考阿里 `Alpha` 的方式，通过 `addTask(TASK_NAME_THREE).afterTask(TASK_NAME_ZERO, TASK_NAME_ONE)`
@@ -174,6 +186,7 @@ project.onGetMonitorRecordCallback = object : OnGetMonitorRecordCallback {
 3. `await` 阻塞当前线程，等待所有任务执行完毕之后，会自动往下走，await 方法携带一个参数，timeOutMillion 表示超时等待的时间
 3. `await()` 方法必须在 start 方法之后调用
 4. 添加任务是通过 `AnchorProject.Builder().addTask` 添加的，典型的构造模式
+5. 设置执行的线程池，可以通过 `AnchorProject.Builder().setThreadPoolExecutor(TaskExecutorManager.instance.cpuThreadPoolExecutor)`
 
 
 ## AnchorTask 介绍
