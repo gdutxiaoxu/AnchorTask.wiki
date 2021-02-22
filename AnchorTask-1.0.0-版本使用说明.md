@@ -74,6 +74,10 @@ class ApplicationAnchorTaskCreator : IAnchorTaskCreator {
 }
 ```
 
+Demo 跑起来，可以看到预期的效果。
+
+![](https://gitee.com/gdutxiaoxu/blog-picture/raw/master/21/01/20210222094032.png)
+
 
 ## 基本使用
 
